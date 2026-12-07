@@ -137,6 +137,27 @@ function walk(dir) {
 }
 walk(root);
 
+// jsDelivr serves a GitHub ref only if the whole package is <= 50 MB, so each cdn-* shard must stay under that.
+const SHARD_LIMIT = 48 * 1000 * 1000;
+if (catalog.cdn && catalog.cdn.shards) {
+  const common = ['catalog.json', 'README.md', 'CREDITS.md', 'LICENSE', 'LICENSES'];
+  const sizeOf = (p) => {
+    const f = join(root, p);
+    if (!existsSync(f)) return 0;
+    const st = statSync(f);
+    if (!st.isDirectory()) return st.size;
+    return readdirSync(f).reduce((a, n) => a + sizeOf(join(p, n)), 0);
+  };
+  const shards = {};
+  for (const [prefix, ref] of Object.entries(catalog.cdn.shards)) (shards[ref] ||= new Set()).add(prefix.replace(/\/$/, ''));
+  for (const [ref, prefixes] of Object.entries(shards)) {
+    const n = [...new Set([...common, ...prefixes])].reduce((a, p) => a + sizeOf(p), 0);
+    if (n > SHARD_LIMIT) err(`CDN shard ${ref} is ${(n / 1e6).toFixed(1)} MB (> 48 MB); jsDelivr would refuse it`);
+  }
+  for (const p of [...catalog.pedals.map((x) => x.image), ...catalog.sounds.filter((s) => s.path).map((s) => s.path)])
+    if (!Object.keys(catalog.cdn.shards).some((k) => p.startsWith(k))) err(`no CDN shard for ${p}`);
+}
+
 const committed = catalog.sounds.filter((s) => s.path).length;
 console.log(`pedals ${catalog.pedals.length} (controls ${catalog.pedals.filter((p) => p.controls).length}), sounds ${catalog.sounds.length} (committed ${committed}), files ${count}, ${(total / 1e6).toFixed(1)} MB`);
 for (const w of warnings) console.warn('warn:', w);
