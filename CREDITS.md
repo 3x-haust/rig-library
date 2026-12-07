@@ -71,7 +71,7 @@ Source: <https://commons.wikimedia.org/wiki/Category:Impulse_response>. Licence:
 
 ### OpenAIR and other IRs, as collected in Reverb.js
 
-Source: <https://github.com/andigamesandmusic/Reverb.js>. Licence: per file. 21 file(s) copied here, 15 linked to the original URL.
+Source: <https://github.com/andigamesandmusic/Reverb.js>. Licence: per file. 11 file(s) copied here, 25 linked to the original URL.
 
 - `ir-openair-abernyte-grain-silo`: OpenAIR: Abernyte Grain Silo, by OpenAIR library (University of York) contributors, CC-BY-NC-SA, <http://www.openairlib.net/auralizationdb/content/abernyte-grain-silo> (linked only)
 - `ir-openair-arbroath-abbey-sacristy`: OpenAIR: Arbroath Abbey Sacristy, by OpenAIR library (University of York) contributors, CC-BY-NC-SA, <http://www.openairlib.net/auralizationdb/content/arbroath-abbey-sacristy> (linked only)
@@ -83,32 +83,32 @@ Source: <https://github.com/andigamesandmusic/Reverb.js>. Licence: per file. 21 
 - `ir-openair-elveden-hall-visitors-cloakroom`: OpenAIR: Elveden Hall Visitors Cloakroom, by OpenAIR library (University of York) contributors, CC-BY-NC-ND, <http://www.openairlib.net/auralizationdb/content/elveden-hall-suffolk-england> (linked only)
 - `ir-openair-empty-apartment-bedroom`: OpenAIR: Empty Apartment Bedroom, by OpenAIR library (University of York) contributors, CC0-1.0, <http://www.openairlib.net/auralizationdb/content/empty-apartment-bedroom>
 - `ir-openair-errol-brickworks-kiln`: OpenAIR: Errol Brickworks Kiln, by OpenAIR library (University of York) contributors, CC-BY-NC-SA, <http://www.openairlib.net/auralizationdb/content/errol-brickworks-errol-perth-and-kinross> (linked only)
-- `ir-openair-falkland-palace-royal-tennis-court`: OpenAIR: Falkland Palace Royal Tennis Court, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/falkland-palace-royal-tennis-court>
+- `ir-openair-falkland-palace-royal-tennis-court`: OpenAIR: Falkland Palace Royal Tennis Court, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/falkland-palace-royal-tennis-court> (linked only)
 - `ir-openair-hamilton-mausoleum`: OpenAIR: Hamilton Mausoleum, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/hamilton-mausoleum> (linked only)
 - `ir-reverbjs-inside-piano`: Inside a Yamaha baby grand piano (damper down), by Andi (Reverb.js), CC-BY-SA-3.0, <https://github.com/andigamesandmusic/Reverb.js/blob/6ad21a43346af80ca43b39762f0634ee6226ffe5/Library/InsidePiano.wav>
 - `ir-openair-kinoull-aisle`: OpenAIR: Kinoull Aisle, by OpenAIR library (University of York) contributors, CC-BY-NC-SA, <http://www.openairlib.net/auralizationdb/content/kinoull-aisle-perth> (linked only)
-- `ir-openair-lady-chapel-st-albans-cathedral`: OpenAIR: Lady Chapel St Albans Cathedral, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/lady-chapel-st-albans-cathedral>
+- `ir-openair-lady-chapel-st-albans-cathedral`: OpenAIR: Lady Chapel St Albans Cathedral, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/lady-chapel-st-albans-cathedral> (linked only)
 - `ir-openair-maes-howe`: OpenAIR: Maes Howe, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/maes-howe>
 - `ir-reverbjs-midiverb-mark-2preset-29`: Midiverb II (preset 29), by Andi (Reverb.js), CC-BY-SA-3.0, <https://github.com/andigamesandmusic/Reverb.js/blob/6ad21a43346af80ca43b39762f0634ee6226ffe5/Library/MidiverbMark2Preset29.wav>
 - `ir-openair-perth-city-hall-balcony`: OpenAIR: Perth City Hall Balcony, by OpenAIR library (University of York) contributors, CC-BY-NC-SA, <http://www.openairlib.net/auralizationdb/content/perth-city-hall> (linked only)
 - `ir-openair-purnodes-railroad-tunnel`: OpenAIR: Purnodes Railroad Tunnel, by OpenAIR library (University of York) contributors, CC0-1.0, <http://www.openairlib.net/auralizationdb/content/railroad-tunnel-purnodes-tunnel>
 - `ir-openair-r1nuclear-reactor-hall`: OpenAIR: R1Nuclear Reactor Hall, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/r1-nuclear-reactor-hall> (linked only)
 - `ir-openair-saint-lawrence-church-molenbeek-wersbeek-belgium`: OpenAIR: Saint Lawrence Church Molenbeek Wersbeek Belgium, by OpenAIR library (University of York) contributors, CC0-1.0, <http://www.openairlib.net/auralizationdb/content/saint-lawrence-church-molenbeek-wersbeek-belgium>
-- `ir-openair-spokane-womans-club`: OpenAIR: Spokane Womans Club, by OpenAIR library (University of York) contributors, CC-BY, <http://www.openairlib.net/auralizationdb/content/spokane-womans-club>
-- `ir-openair-sports-centre-university-of-york`: OpenAIR: Sports Centre University Of York, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/sports-centre-university-york>
+- `ir-openair-spokane-womans-club`: OpenAIR: Spokane Womans Club, by OpenAIR library (University of York) contributors, CC-BY, <http://www.openairlib.net/auralizationdb/content/spokane-womans-club> (linked only)
+- `ir-openair-sports-centre-university-of-york`: OpenAIR: Sports Centre University Of York, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/sports-centre-university-york> (linked only)
 - `ir-openair-st-andrews-church`: OpenAIR: St Andrews Church, by OpenAIR library (University of York) contributors, CC-BY-SA-3.0, <http://www.openairlib.net/auralizationdb/content/st-andrews-church>
 - `ir-openair-st-marys-abbey-reconstruction-phase-1`: OpenAIR: St Marys Abbey Reconstruction Phase 1, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/st-marys-abbey-reconstruction> (linked only)
 - `ir-openair-st-marys-abbey-reconstruction-phase-2`: OpenAIR: St Marys Abbey Reconstruction Phase 2, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/st-marys-abbey-reconstruction> (linked only)
 - `ir-openair-st-marys-abbey-reconstruction-phase-3`: OpenAIR: St Marys Abbey Reconstruction Phase 3, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/st-marys-abbey-reconstruction> (linked only)
-- `ir-openair-st-patricks-church-patrington-position-1`: OpenAIR: St Patricks Church Patrington Position 1, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/st-patricks-church-patrington>
-- `ir-openair-st-patricks-church-patrington-position-2`: OpenAIR: St Patricks Church Patrington Position 2, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/st-patricks-church-patrington>
-- `ir-openair-st-patricks-church-patrington-position-3`: OpenAIR: St Patricks Church Patrington Position 3, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/st-patricks-church-patrington>
+- `ir-openair-st-patricks-church-patrington-position-1`: OpenAIR: St Patricks Church Patrington Position 1, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/st-patricks-church-patrington> (linked only)
+- `ir-openair-st-patricks-church-patrington-position-2`: OpenAIR: St Patricks Church Patrington Position 2, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/st-patricks-church-patrington> (linked only)
+- `ir-openair-st-patricks-church-patrington-position-3`: OpenAIR: St Patricks Church Patrington Position 3, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/st-patricks-church-patrington> (linked only)
 - `ir-openair-stairway-university-of-york`: OpenAIR: Stairway University Of York, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/st-marys-abbey-reconstruction>
 - `ir-openair-terrys-factory-warehouse`: OpenAIR: Terrys Factory Warehouse, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/terrys-factory-warehouse> (linked only)
-- `ir-openair-terrys-typing-room`: OpenAIR: Terrys Typing Room, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/terrys-typing-room>
-- `ir-openair-tyndall-bruce-monument`: OpenAIR: Tyndall Bruce Monument, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/tyndall-bruce-monument>
+- `ir-openair-terrys-typing-room`: OpenAIR: Terrys Typing Room, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/terrys-typing-room> (linked only)
+- `ir-openair-tyndall-bruce-monument`: OpenAIR: Tyndall Bruce Monument, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/tyndall-bruce-monument> (linked only)
 - `ir-openair-underground-car-park`: OpenAIR: Underground Car Park, by OpenAIR library (University of York) contributors, CC-BY-SA-3.0, <http://www.openairlib.net/auralizationdb/content/underground-car-park>
-- `ir-openair-york-minster`: OpenAIR: York Minster, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/york-minster>
+- `ir-openair-york-minster`: OpenAIR: York Minster, by OpenAIR library (University of York) contributors, CC-BY-SA, <http://www.openairlib.net/auralizationdb/content/york-minster> (linked only)
 
 OpenAIR (University of York) was the original publisher of the OpenAIR files; its site is offline, so the Reverb.js copies are used. CC BY-SA files are redistributed under the same licence. Files licensed Non-commercial are not copied, only linked.
 
