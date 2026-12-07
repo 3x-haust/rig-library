@@ -3,7 +3,7 @@
 Content library for [RIG](https://rig.3xhaust.dev), a web guitar/bass multi-effects app:
 
 - **526 real pedal photos**: top-down, transparent background, cropped, PNG at most 400 px wide, with real-world sizes in inches.
-- **Control layouts for 182 pedals**: where each knob, switch, footswitch and LED sits on the photo, and what is printed next to it, so the app can put working controls exactly on the picture.
+- **Control layouts for all 526 pedals**: where each knob, switch, footswitch and LED sits on the photo, and what is printed next to it, so the app can put working controls exactly on the picture.
 - **DSP fallback hints for every pedal**: a circuit family plus a few voicing numbers, used when there is no capture file.
 - **Free sound files**: NAM (`.nam`), AIDA-X (`.json`), GuitarML/Proteus (`.json`) and impulse responses (`.wav`). A file is copied here only if its licence allows redistribution. Otherwise the catalog points at the original URL, or links to the page only.
 
@@ -45,6 +45,7 @@ sounds/ir/<id>.wav      impulse responses (cabinet and reverb)
 LICENSES/               third-party licence texts
 CREDITS.md              sources, authors and licences
 scripts/validate.mjs    checks the catalog against the files
+scripts/merge-controls.mjs  copies annotations/controls-*.json (+ selector-angles.json) into catalog.json
 scripts/publish-cdn.sh  refreshes the cdn-* branches that jsDelivr serves
 ```
 
@@ -90,7 +91,12 @@ type Control = {
   w?: number; h?: number;              // size as fractions of image width / height (Boss-style pads, treadles, displays, sliders)
   positions?: number;                  // switches: number of positions (2, 3, or N for rotary selectors)
   options?: string[];                  // switches: printed position labels in order (may be empty when nothing is printed)
-  orientation?: 'vertical' | 'horizontal';  // sliders
+  orientation?: 'vertical' | 'horizontal';  // sliders, toggles
+  angle?: number;                      // knobs: pointer direction as photographed, degrees clockwise from 12 o'clock (-180..180)
+  sweep?: number;                      // knobs: total rotation in degrees, centred on 12 o'clock (default 300)
+  angles?: number[];                   // stepped selectors: pointer angle of each position, in option order (may pass ±180 to stay monotonic)
+  value?: number;                      // switches: position index as photographed; sliders/treadles: 0..1 of travel
+  color?: string;                      // leds: lit colour, '#rrggbb'
 };
 
 type DspFamily =
@@ -140,7 +146,8 @@ type Sound = {
 
 ## Notes for the app
 
-- **Coordinates.** `x` and `y` are fractions of the photo's width and height, and `d` is a fraction of its width. Draw the photo at `widthIn × heightIn` scaled, and the controls keep their places. Knob pointers in the photos sit at whatever position the photo shows, so draw your own pointer on top.
+- **Coordinates.** `x` and `y` are fractions of the photo's width and height, and `d` is a fraction of its width. Draw the photo at `widthIn × heightIn` scaled, and the controls keep their places.
+- **Knob positions.** `angle` is where the pointer sits in the photo. A plain knob covers `-sweep/2 .. +sweep/2`, so its photographed value is `angle / sweep + 0.5` of the range; rotate a crop of the photo by the difference to show other values. Stepped selectors with `angles` list the pointer angle of each position instead; the photographed position is the one nearest to `angle`. Two knobs with the same centre are a concentric pair (the smaller one sits on top).
 - **Captures vs. DSP.** When `pedal.captures` is not empty, prefer those files. Otherwise build the pedal from `dsp.family` and `dsp.voicing`.
 - **GuitarML conditioned models.** A model with `conditioning: ["gain"]` (`model_data.input_size` = 2) expects `[audio, gain]` per sample, with gain in 0..1. `["drive", "tone"]` expects `[audio, drive, tone]`. These map naturally to the knobs of the linked pedal.
 - **NAM.** These files have no `sample_rate` field, so they are 48 kHz (the NAM default for v0.5). They are full "standard" WaveNet models unless the name says lite/feather.

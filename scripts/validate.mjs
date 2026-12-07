@@ -85,6 +85,23 @@ for (const p of catalog.pedals) {
       if (!(c.x >= 0 && c.x <= 1 && c.y >= 0 && c.y <= 1)) err(`${where}: control ${c.label || c.param} out of 0..1`);
       if (c.d === undefined && (c.w === undefined || c.h === undefined)) err(`${where}: control ${c.label || c.param} needs d or w/h`);
       if (typeof c.label !== 'string') err(`${where}: control label must be a string`);
+      const name = c.label || c.param;
+      const num = (v) => typeof v === 'number' && Number.isFinite(v);
+      if (c.type === 'knob' && !num(c.angle)) err(`${where}: knob ${name} needs angle`);
+      if (c.angle !== undefined && !(num(c.angle) && c.angle >= -180 && c.angle <= 180)) err(`${where}: ${name} angle must be -180..180`);
+      if (c.sweep !== undefined && !(num(c.sweep) && c.sweep > 0 && c.sweep <= 360)) err(`${where}: ${name} sweep must be 0..360`);
+      if (c.positions !== undefined && !(Number.isInteger(c.positions) && c.positions >= 2)) err(`${where}: ${name} positions must be an integer >= 2`);
+      if (c.options !== undefined && (!Array.isArray(c.options) || (c.positions && c.options.length > 0 && c.options.length !== c.positions))) err(`${where}: ${name} options must list one label per position`);
+      if (c.angles !== undefined) {
+        if (!Array.isArray(c.angles) || !c.angles.every(num) || c.angles.length !== c.positions) err(`${where}: ${name} angles must have one number per position`);
+        else if (!c.angles.every((a, i) => i === 0 || Math.sign(a - c.angles[i - 1]) === Math.sign(c.angles[1] - c.angles[0]))) err(`${where}: ${name} angles must be monotonic`);
+      }
+      if (c.value !== undefined) {
+        if (!num(c.value)) err(`${where}: ${name} value must be a number`);
+        else if (c.type === 'slider' || c.type === 'treadle' ? c.value < 0 || c.value > 1 : c.value < 0 || c.value > (c.positions ?? 2) - 1) err(`${where}: ${name} value out of range`);
+      }
+      if (c.color !== undefined && !/^#[0-9a-f]{6}$/i.test(c.color)) err(`${where}: ${name} color must be #rrggbb`);
+      if (c.orientation !== undefined && !['vertical', 'horizontal'].includes(c.orientation)) err(`${where}: ${name} bad orientation`);
     }
   }
   if (!p.dsp || typeof p.dsp.family !== 'string') err(`${where}: dsp.family missing`);

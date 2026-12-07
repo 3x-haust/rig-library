@@ -23,7 +23,7 @@ publish() {
   if [ -n "$parent" ] && [ "$(git rev-parse "$parent^{tree}")" = "$tree" ]; then
     echo "$branch: unchanged"; return
   fi
-  msg=$(printf 'CDN shard of %s %s\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n' "$SRC" "$SHORT")
+  msg=$(printf 'CDN shard of %s %s\n' "$SRC" "$SHORT")
   if [ -n "$parent" ]; then commit=$(echo "$msg" | git commit-tree "$tree" -p "$parent"); else commit=$(echo "$msg" | git commit-tree "$tree"); fi
   git update-ref "refs/heads/$branch" "$commit"
   echo "$branch: $commit"
