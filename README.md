@@ -11,14 +11,27 @@ Everything is described in one file, [`catalog.json`](catalog.json). Credits are
 
 ## Loading from the app
 
-Fetch files through jsDelivr, with raw GitHub as the fallback. Every path in the catalog is relative to the repository root.
+Every path in the catalog is relative to the repository root. Fetch files through jsDelivr, with raw GitHub as the fallback.
 
-```
-https://cdn.jsdelivr.net/gh/3x-haust/rig-library@main/<path>
-https://raw.githubusercontent.com/3x-haust/rig-library/main/<path>
+jsDelivr refuses a GitHub repository bigger than 50 MB ("Package size exceeded"), and this one is bigger. So `@main` does **not** work on jsDelivr. Each top folder is mirrored into a smaller branch, and you pick the branch by path prefix (`catalog.cdn.shards`):
+
+| path prefix | jsDelivr ref |
+| --- | --- |
+| `catalog.json`, `pedals/` | `cdn-pedals` |
+| `sounds/nam/`, `sounds/aidax/`, `sounds/proteus/` | `cdn-models` |
+| `sounds/ir/` | `cdn-ir` |
+
+```js
+const SHARDS = { 'catalog.json': 'cdn-pedals', 'pedals/': 'cdn-pedals', 'sounds/nam/': 'cdn-models',
+  'sounds/aidax/': 'cdn-models', 'sounds/proteus/': 'cdn-models', 'sounds/ir/': 'cdn-ir' };
+const ref = (path) => SHARDS[Object.keys(SHARDS).filter((p) => path.startsWith(p)).sort((a, b) => b.length - a.length)[0]];
+const urls = (path) => [
+  `https://cdn.jsdelivr.net/gh/3x-haust/rig-library@${ref(path)}/${path}`,
+  `https://raw.githubusercontent.com/3x-haust/rig-library/main/${path}`,
+];
 ```
 
-No file is larger than 20 MB, which is jsDelivr's per-file limit. To pin a version, use `@<commit>` in place of `@main`.
+Each shard branch stays well under 50 MB, and no file is larger than 20 MB (jsDelivr's per-file limit). After changing `main`, run `sh scripts/publish-cdn.sh` and push the three `cdn-*` branches. To pin a version, use a shard commit hash as the ref.
 
 ## Layout
 
@@ -32,6 +45,7 @@ sounds/ir/<id>.wav      impulse responses (cabinet and reverb)
 LICENSES/               third-party licence texts
 CREDITS.md              sources, authors and licences
 scripts/validate.mjs    checks the catalog against the files
+scripts/publish-cdn.sh  refreshes the cdn-* branches that jsDelivr serves
 ```
 
 ## catalog.json schema
@@ -40,7 +54,12 @@ scripts/validate.mjs    checks the catalog against the files
 type Catalog = {
   version: 1;
   generatedAt: string;                 // ISO 8601
-  cdn: { primary: string; fallback: string };  // base URLs, append a path
+  cdn: {
+    primary: string;                   // 'https://cdn.jsdelivr.net/gh/3x-haust/rig-library@{ref}/{path}'
+    shards: Record<string, string>;    // path prefix -> ref (longest prefix wins)
+    fallback: string;                  // 'https://raw.githubusercontent.com/3x-haust/rig-library/main/{path}'
+    note: string;
+  };
   pedals: Pedal[];
   sounds: Sound[];
 };
@@ -126,7 +145,7 @@ type Sound = {
 - **GuitarML conditioned models.** A model with `conditioning: ["gain"]` (`model_data.input_size` = 2) expects `[audio, gain]` per sample, with gain in 0..1. `["drive", "tone"]` expects `[audio, drive, tone]`. These map naturally to the knobs of the linked pedal.
 - **NAM.** These files have no `sample_rate` field, so they are 48 kHz (the NAM default for v0.5). They are full "standard" WaveNet models unless the name says lite/feather.
 - **IRs.** Some reverb IRs are stereo 32-bit float. Cabinet IRs are mono or stereo 16/24-bit. Normalise before convolving.
-- **Linked files (`url` without `manual`).** These are pinned to a commit on raw.githubusercontent.com, which sends `Access-Control-Allow-Origin: *`. Most NAM files are linked rather than copied only to keep this repo small (they are GPL-3.0 and could be mirrored). Files marked `redistributable: false` are licensed non-commercial (CC BY-NC-*); load them only from the original URL and only if RIG stays non-commercial.
+- **Linked files (`url` without `manual`).** These are pinned to a commit on raw.githubusercontent.com, which sends `Access-Control-Allow-Origin: *`. Most NAM files and the larger OpenAIR reverb IRs are linked rather than copied only to keep the CDN shards small (their licences would allow mirroring). Files marked `redistributable: false` are licensed non-commercial (CC BY-NC-*); load them only from the original URL and only if RIG stays non-commercial.
 - **Voxengo IRs** may be shared only free of charge, unaltered, with the notice in `LICENSES/Voxengo-IMreverbs.txt`, and nobody may profit from distributing them. Show the attribution.
 - **CC BY-SA / GPL files.** Show `attribution` somewhere in the app (an about or credits screen listing the files in use is enough).
 
