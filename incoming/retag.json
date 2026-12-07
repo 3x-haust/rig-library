@@ -3818,5 +3818,282 @@
    "subcategoryConfidence": "high"
   }
  },
- "sounds": {}
+ "sounds": {
+  "proteus-tonelibrary-blackstarht40-ampclean": {
+   "ampId": "blackstar-ht-club-40"
+  },
+  "proteus-tonelibrary-blackstarht40-amphighgain": {
+   "ampId": "blackstar-ht-club-40"
+  },
+  "proteus-tonelibrary-blackstarht40-gainknob-sm57mic": {
+   "ampId": "blackstar-ht-club-40"
+  },
+  "proteus-tonelibrary-bluesjramp-volknob": {
+   "ampId": "fender-blues-junior-iv"
+  },
+  "proteus-tonelibrary-mesaiicplus-drive8-5eqoff": {
+   "ampId": "mesa-boogie-mark-iic-plus"
+  },
+  "proteus-tonelibrary-mesaminirec-highgain-directout": {
+   "ampId": "mesa-boogie-mini-rectifier-twenty-five"
+  },
+  "proteus-tonelibrary-mesa-iicplus-driveknob-directout": {
+   "ampId": "mesa-boogie-mark-iic-plus"
+  },
+  "proteus-tonelibrary-princetonamp-clean": {
+   "ampId": "fender-65-princeton-reverb"
+  },
+  "proteus-tonelibrary-neuralpi-bluesjr-fulld": {
+   "ampId": "fender-blues-junior-iv"
+  },
+  "proteus-tonelibrary-neuralpi-fenderprinceton-clean": {
+   "ampId": "fender-65-princeton-reverb"
+  },
+  "proteus-tonelibrary-neuralpi-fenderprinceton-highlevel": {
+   "ampId": "fender-65-princeton-reverb"
+  },
+  "proteus-neuralpi-bluesjr": {
+   "ampId": "fender-blues-junior-iv"
+  },
+  "proteus-neuralpi-ht40-overdrive": {
+   "ampId": "blackstar-ht-club-40"
+  },
+  "proteus-neuralpi-bluesjr-fulld": {
+   "ampId": "fender-blues-junior-iv"
+  },
+  "proteus-darkstar-model-ht40-48k-cond": {
+   "ampId": "blackstar-ht-club-40"
+  },
+  "proteus-automated-guitarampmodelling-ht1": {
+   "ampId": "blackstar-ht-1r"
+  },
+  "aidax-fender-blues-deluxe-clean1": {
+   "ampId": "fender-blues-deluxe-reissue"
+  },
+  "aidax-fender-blues-deluxe-clean2": {
+   "ampId": "fender-blues-deluxe-reissue"
+  },
+  "aidax-fender-blues-deluxe-clean3": {
+   "ampId": "fender-blues-deluxe-reissue"
+  },
+  "aidax-fender-blues-deluxe-crunchy": {
+   "ampId": "fender-blues-deluxe-reissue"
+  },
+  "aidax-fender-blues-deluxe-dirty": {
+   "ampId": "fender-blues-deluxe-reissue"
+  },
+  "aidax-fender-blues-deluxe-gainy": {
+   "ampId": "fender-blues-deluxe-reissue"
+  },
+  "aidax-marshall-jvm410h-clean1": {
+   "ampId": "marshall-jvm410h"
+  },
+  "aidax-marshall-jvm410h-clean2": {
+   "ampId": "marshall-jvm410h"
+  },
+  "aidax-marshall-jvm410h-crunch": {
+   "ampId": "marshall-jvm410h"
+  },
+  "aidax-marshall-jvm410h-od1": {
+   "ampId": "marshall-jvm410h"
+  },
+  "aidax-marshall-jvm410h-od2": {
+   "ampId": "marshall-jvm410h"
+  },
+  "aidax-orange-rockerverb-50-clean": {
+   "ampId": "orange-rockerverb-50-mkiii"
+  },
+  "aidax-orange-rockerverb-50-crunchy1": {
+   "ampId": "orange-rockerverb-50-mkiii"
+  },
+  "aidax-orange-rockerverb-50-crunchy2": {
+   "ampId": "orange-rockerverb-50-mkiii"
+  },
+  "aidax-orange-rockerverb-50-dirty": {
+   "ampId": "orange-rockerverb-50-mkiii"
+  },
+  "aidax-orange-rockerverb-50-nasty": {
+   "ampId": "orange-rockerverb-50-mkiii"
+  },
+  "aidax-fender-twin-reverb-custom1": {
+   "ampId": "fender-65-twin-reverb"
+  },
+  "aidax-fender-twin-reverb-custom2": {
+   "ampId": "fender-65-twin-reverb"
+  },
+  "aidax-fender-twin-reverb-vintage1": {
+   "ampId": "fender-65-twin-reverb"
+  },
+  "aidax-fender-twin-reverb-vintage2": {
+   "ampId": "fender-65-twin-reverb"
+  },
+  "nam-george-b-ceriatone-king-kong-kk-ch2-60s-solo-80s": {
+   "ampId": "ceriatone-king-kong"
+  },
+  "nam-george-b-ceriatone-king-kong-chan2-60s-br-sw2-l": {
+   "ampId": "ceriatone-king-kong"
+  },
+  "nam-george-b-ceriatone-king-kong-channel-1-60s-mode": {
+   "ampId": "ceriatone-king-kong"
+  },
+  "nam-george-b-ceriatone-king-kong-channel-2-80s-mode-both-br-sw-r": {
+   "ampId": "ceriatone-king-kong"
+  },
+  "nam-george-b-ceriatone-king-kong-nam-capture-bogner-blue-chase-tone-secret-pre-deco": {
+   "ampId": "ceriatone-king-kong"
+  },
+  "nam-george-b-ceriatone-king-kong-nam-capture-boosted-peace-keeper-chase-tone-secret-pre-deco-v2": {
+   "ampId": "ceriatone-king-kong"
+  },
+  "nam-george-b-ceriatone-king-kong-nam-capture-broadcast-chase-tone-secret-pre-deco": {
+   "ampId": "ceriatone-king-kong"
+  },
+  "nam-george-b-ceriatone-king-kong-nam-capture-protein-chase-tone-secret-pre-deco": {
+   "ampId": "ceriatone-king-kong"
+  },
+  "nam-george-b-ceriatone-king-kong-nam-capture-turbo-nonna-chase-tone-secret-pre-deco": {
+   "ampId": "ceriatone-king-kong"
+  },
+  "nam-george-b-ceriatone-king-kong-chan2-70s-both-br-sw-l": {
+   "ampId": "ceriatone-king-kong"
+  },
+  "nam-helga-b-5150-blockletter-boosted": {
+   "ampId": "peavey-6505-1992-original"
+  },
+  "nam-helga-b-5150-blockletter-noboost": {
+   "ampId": "peavey-6505-1992-original"
+  },
+  "nam-helga-b-6534-plus-mxr-m77-helga-behrens": {
+   "ampId": "peavey-6534-plus"
+  },
+  "nam-helga-b-6534-plus-mxr-m77": {
+   "ampId": "peavey-6534-plus"
+  },
+  "nam-helga-b-6534-plus-no-boost": {
+   "ampId": "peavey-6534-plus"
+  },
+  "nam-helga-b-6534-plus-od808": {
+   "ampId": "peavey-6534-plus"
+  },
+  "nam-helga-b-jsx-ultra-m77-fixed": {
+   "ampId": "peavey-jsx"
+  },
+  "nam-helga-b-jsx-ultra-m77-ground-hum": {
+   "ampId": "peavey-jsx"
+  },
+  "nam-helga-b-jsx-ultra-od808": {
+   "ampId": "peavey-jsx"
+  },
+  "nam-helga-b-jsx-crunch-m77": {
+   "ampId": "peavey-jsx"
+  },
+  "nam-helga-b-jsx-crunch-noboost-0-004": {
+   "ampId": "peavey-jsx"
+  },
+  "nam-helga-b-jsx-crunch-od808": {
+   "ampId": "peavey-jsx"
+  },
+  "nam-jason-z-ksr-ceres-light-blue-channel-all-noon-eq": {
+   "pedalId": "ksr-ceres"
+  },
+  "nam-jason-z-ksr-ceres-purple-channel-all-noon-eq": {
+   "pedalId": "ksr-ceres"
+  },
+  "nam-jason-z-ksr-vesta-light-blue-channel-all-noon-eq": {
+   "pedalId": "ksr-vesta"
+  },
+  "nam-jason-z-ksr-vesta-purple-channel-all-noon-eq": {
+   "pedalId": "ksr-vesta"
+  },
+  "nam-jason-z-tech21-dug-dp3x-bass-preamp-pedal-all-dimed-no-shift": {
+   "pedalId": "tech21-dug-dp-3x"
+  },
+  "nam-luis-r-driftwood-purple-nightmare-ts-engaged": {
+   "ampId": "driftwood-purple-nightmare-amp"
+  },
+  "nam-phillipe-p-bug6262-crunch-nodrive-cab": {
+   "ampId": "bugera-6262-infinium"
+  },
+  "nam-phillipe-p-bugera6262-crunch-nodrive": {
+   "ampId": "bugera-6262-infinium"
+  },
+  "nam-phillipe-p-bugera6262-lead-m77": {
+   "ampId": "bugera-6262-infinium"
+  },
+  "nam-phillipe-p-bugera6262-lead-m77-gain1-5": {
+   "ampId": "bugera-6262-infinium"
+  },
+  "nam-phillipe-p-bugera6262-lead-nodrive-cab": {
+   "ampId": "bugera-6262-infinium"
+  },
+  "nam-phillipe-p-bugera6262-lead-nodrive": {
+   "ampId": "bugera-6262-infinium"
+  },
+  "nam-phillipe-p-voxac15-jonar1": {
+   "ampId": "vox-ac15c1"
+  },
+  "nam-phillipe-p-voxac15-jonar2": {
+   "ampId": "vox-ac15c1"
+  },
+  "nam-phillipe-p-voxac15-jonar3": {
+   "ampId": "vox-ac15c1"
+  },
+  "nam-phillipe-p-voxac15-jonar4": {
+   "ampId": "vox-ac15c1"
+  },
+  "nam-phillipe-p-voxac15-topboost": {
+   "ampId": "vox-ac15c1"
+  },
+  "nam-roman-a-lt-mesa-markiv-1": {
+   "ampId": "mesa-boogie-mark-iv"
+  },
+  "nam-tim-r-fender-twinverb-norm-bright": {
+   "ampId": "fender-65-twin-reverb"
+  },
+  "nam-tim-r-fender-twinverb-vibrato-bright": {
+   "ampId": "fender-65-twin-reverb"
+  },
+  "nam-tim-r-magnatone-super-59-mkii-ts9-on-full": {
+   "ampId": "magnatone-super-fifty-nine-m-80"
+  },
+  "nam-tim-r-magnatone-super-59-mkii-bridged-blend": {
+   "ampId": "magnatone-super-fifty-nine-m-80"
+  },
+  "nam-tim-r-magnatone-super-59-mkii-bridged-driven": {
+   "ampId": "magnatone-super-fifty-nine-m-80"
+  },
+  "nam-tim-r-magnatone-super-59-mkii-bridged-br-bias": {
+   "ampId": "magnatone-super-fifty-nine-m-80"
+  },
+  "nam-tim-r-magnatone-super-59-mkii-bridged-kloned": {
+   "ampId": "magnatone-super-fifty-nine-m-80"
+  },
+  "nam-tim-r-magnatone-super-59-mkii-ch1-br": {
+   "ampId": "magnatone-super-fifty-nine-m-80"
+  },
+  "nam-tim-r-magnatone-super-59-mkii-ch1-norm": {
+   "ampId": "magnatone-super-fifty-nine-m-80"
+  },
+  "nam-tim-r-magnatone-super-59-mkii-ch2-br": {
+   "ampId": "magnatone-super-fifty-nine-m-80"
+  },
+  "nam-tim-r-magnatone-super-59-mkii-ch2-norm": {
+   "ampId": "magnatone-super-fifty-nine-m-80"
+  },
+  "nam-tim-r-magnatone-super-59-mkii-maxd-ts9": {
+   "ampId": "magnatone-super-fifty-nine-m-80"
+  },
+  "nam-tim-r-magnatone-super-59-mkii-maxd": {
+   "ampId": "magnatone-super-fifty-nine-m-80"
+  },
+  "nam-tim-r-magnatone-super-59-mkii-pushed-ts9": {
+   "ampId": "magnatone-super-fifty-nine-m-80"
+  },
+  "nam-tim-r-magnatone-super-59-mkii-pushed": {
+   "ampId": "magnatone-super-fifty-nine-m-80"
+  },
+  "nam-tudor-n-ceriatone-molecular-50": {
+   "ampId": "ceriatone-molecular-50"
+  }
+ }
 }
