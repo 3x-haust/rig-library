@@ -1,0 +1,3822 @@
+{
+ "pedals": {
+  "aguilar-agro": {
+   "subcategory": "overdrive",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "aguilar-chorusaurus": {
+   "subcategory": "chorus",
+   "instrument": "bass",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "aguilar-filter-twin": {
+   "subcategory": "envelope",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "aguilar-fuzzistor": {
+   "subcategory": "fuzz",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "aguilar-octamizer": {
+   "subcategory": "octave",
+   "instrument": "bass",
+   "tags": [
+    "down"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "aguilar-tlc": {
+   "subcategory": "compressor",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "aguilar-tone-hammer": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [
+    "di"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ampeg-classic-analog-bass-preamp": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [
+    "di"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ampeg-liquifier": {
+   "subcategory": "chorus",
+   "instrument": "bass",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ampeg-octo-comp": {
+   "subcategory": "compressor",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "ampeg-scrambler": {
+   "subcategory": "overdrive",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "ampeg-sgt-di": {
+   "subcategory": "preamp",
+   "instrument": "guitar",
+   "tags": [
+    "di"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "analogman-ardx20": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "analogman-beano-boost": {
+   "subcategory": "boost",
+   "instrument": "guitar",
+   "tags": [
+    "treble"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "analogman-bi-chorus": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "analogman-bi-comprossor": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [
+    "ota"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "analogman-king-of-tone": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "bluesbreaker"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "analogman-mini-chorus": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "analogman-prince-of-tone": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "bluesbreaker"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "analogman-sunface": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "fuzz-face"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "behringer-nr300": {
+   "subcategory": "gate",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "behringer-sf300": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "behringer-to800": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "behringer-uv300": {
+   "subcategory": "vibe",
+   "instrument": "guitar",
+   "tags": [
+    "vibrato"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "boss-bb1x": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [
+    "di"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "boss-bc2": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "boss-bd2": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "boss-bf3": {
+   "subcategory": "flanger",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "boss-ce2w": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "boss-ch1": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "boss-cs3": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "boss-dd3": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "boss-dd500": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "boss-dd7": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "boss-dd8": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "boss-dm2w": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "boss-ds1": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "boss-ds1w": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "boss-ds2": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "boss-fz5": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "boss-ge7": {
+   "subcategory": "eq",
+   "instrument": "guitar",
+   "tags": [
+    "graphic"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "boss-geb7": {
+   "subcategory": "eq",
+   "instrument": "bass",
+   "tags": [
+    "graphic"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "boss-hm2w": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [
+    "high-gain"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "boss-ls2": {
+   "subcategory": "utility",
+   "instrument": "both",
+   "tags": [
+    "switcher"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "boss-mt2": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [
+    "high-gain"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "boss-ns2": {
+   "subcategory": "gate",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "boss-oc5": {
+   "subcategory": "octave",
+   "instrument": "both",
+   "tags": [
+    "polyphonic"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "boss-od3": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "boss-ph3": {
+   "subcategory": "phaser",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "boss-ps6": {
+   "subcategory": "pitch",
+   "instrument": "guitar",
+   "tags": [
+    "harmonizer"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "boss-re2": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "tape"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "boss-rv6": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "boss-sd1": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "boss-sd1w": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "boss-sy1": {
+   "subcategory": "synth",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "boss-tb2w": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "tone-bender"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "boss-tr2": {
+   "subcategory": "tremolo",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "boss-tu3": {
+   "subcategory": "tuner",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "boss-vb2w": {
+   "subcategory": "vibe",
+   "instrument": "guitar",
+   "tags": [
+    "vibrato"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "catalinbread-belle": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "tape"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "catalinbread-dirty-little-secret": {
+   "subcategory": "amp-sim",
+   "instrument": "guitar",
+   "tags": [
+    "british"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "catalinbread-echorec": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "tape"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "catalinbread-formula5": {
+   "subcategory": "amp-sim",
+   "instrument": "guitar",
+   "tags": [
+    "american"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "catalinbread-galileo": {
+   "subcategory": "boost",
+   "instrument": "guitar",
+   "tags": [
+    "treble"
+   ],
+   "subcategoryConfidence": "medium"
+  },
+  "catalinbread-many-worlds": {
+   "subcategory": "phaser",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "catalinbread-naga-viper": {
+   "subcategory": "boost",
+   "instrument": "guitar",
+   "tags": [
+    "treble"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "catalinbread-rah": {
+   "subcategory": "amp-sim",
+   "instrument": "guitar",
+   "tags": [
+    "british"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "catalinbread-sabbra-cadabra": {
+   "subcategory": "amp-sim",
+   "instrument": "guitar",
+   "tags": [
+    "british"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "catalinbread-soft-focus": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "ambient"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "catalinbread-supercharged": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "catalinbread-talisman": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "plate"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "catalinbread-topanga": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "spring"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "chasebliss-blooper": {
+   "subcategory": "looper",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "chasebliss-brothers": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "chasebliss-clean": {
+   "subcategory": "compressor",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "chasebliss-dark-world": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "chasebliss-generation-loss-mk2": {
+   "subcategory": "lofi",
+   "instrument": "guitar",
+   "tags": [
+    "tape"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "chasebliss-habit": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "chasebliss-lossy": {
+   "subcategory": "lofi",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "chasebliss-mood": {
+   "subcategory": "multi",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "chasebliss-mood-mk2": {
+   "subcategory": "multi",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "chasebliss-onward": {
+   "subcategory": "glitch",
+   "instrument": "guitar",
+   "tags": [
+    "granular"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "chasebliss-thermae": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "chasebliss-warped-vinyl-mk2": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "danelectro-3699-fuzz": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "danelectro-back-talk": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "reverse"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "danelectro-cool-cat": {
+   "subcategory": "tremolo",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "danelectro-fab-tone": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "danelectro-daddy-o": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "danelectro-spring-king": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "spring"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "danelectro-the-breakdown": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "bluesbreaker"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "darkglass-alpha-omega": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [
+    "di"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "darkglass-alpha-omega-ultra": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [
+    "di"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "darkglass-dfz": {
+   "subcategory": "fuzz",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "darkglass-element": {
+   "subcategory": "ir-cab",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "darkglass-harmonic-booster": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "darkglass-hyper-luminal": {
+   "subcategory": "compressor",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "darkglass-b3k": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "darkglass-microtubes-b7k": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [
+    "di"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "darkglass-microtubes-b7k-ultra": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [
+    "di"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "darkglass-microtubes-x": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "darkglass-microtubes-x-ultra": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [
+    "di"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "darkglass-microtubes-x7": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [
+    "di"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "darkglass-vintage-microtubes": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "darkglass-vintage-ultra": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [
+    "di"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "digitech-bad-monkey": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "digitech-death-metal": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [
+    "high-gain"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "digitech-digidelay": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "digitech-drop": {
+   "subcategory": "pitch",
+   "instrument": "guitar",
+   "tags": [
+    "drop"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "digitech-grunge": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "digitech-jamman-stereo": {
+   "subcategory": "looper",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "digitech-obscura": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "digitech-polara": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "digitech-rv7": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "digitech-trio": {
+   "subcategory": "looper",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "digitech-ventura": {
+   "subcategory": "vibe",
+   "instrument": "guitar",
+   "tags": [
+    "uni-vibe"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "digitech-whammy-4": {
+   "subcategory": "pitch",
+   "instrument": "guitar",
+   "tags": [
+    "whammy"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "digitech-whammy": {
+   "subcategory": "pitch",
+   "instrument": "guitar",
+   "tags": [
+    "whammy"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "digitech-whammy-dt": {
+   "subcategory": "pitch",
+   "instrument": "guitar",
+   "tags": [
+    "whammy"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "digitech-ricochet": {
+   "subcategory": "pitch",
+   "instrument": "guitar",
+   "tags": [
+    "whammy"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "dod-looking-glass": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "dod-250": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "dunlop-535q": {
+   "subcategory": "wah",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "dunlop-95Q": {
+   "subcategory": "wah",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "dunlop-105q": {
+   "subcategory": "wah",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "dunlop-cbm95": {
+   "subcategory": "wah",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "dunlop-gcb95": {
+   "subcategory": "wah",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "dunlop-dvp3": {
+   "subcategory": "volume",
+   "instrument": "both",
+   "tags": [
+    "expression"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "dunlop-dvp4": {
+   "subcategory": "volume",
+   "instrument": "both",
+   "tags": [
+    "expression"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "dunlop-ejf1": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "fuzz-face"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "dunlop-ffm2": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "fuzz-face",
+    "germanium"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "dunlop-jhf1": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "fuzz-face"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "dunlop-ffm3": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "fuzz-face"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "dunlop-jd4s": {
+   "subcategory": "vibe",
+   "instrument": "guitar",
+   "tags": [
+    "uni-vibe"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "dunlop-ffm1": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "fuzz-face"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "dunlop-sc95": {
+   "subcategory": "wah",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "dunlop-uv1": {
+   "subcategory": "vibe",
+   "instrument": "guitar",
+   "tags": [
+    "uni-vibe"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-afterneath": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "ambient"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-arrows": {
+   "subcategory": "boost",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-astral-destiny": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "shimmer"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-avalanche-run": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-bit-commander": {
+   "subcategory": "synth",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-black-eye": {
+   "subcategory": "utility",
+   "instrument": "both",
+   "tags": [
+    "aby"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-data-corrupter": {
+   "subcategory": "synth",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-disaster-transport-sr": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-dispatch-master": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-dunes": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-ghost-echo-v1": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "room"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-hoof": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "muff"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-palisades": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-plumes": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-rainbow-machine": {
+   "subcategory": "pitch",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-sea-machine": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-space-spiral": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-special-cranker": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-spires": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-swiss-things": {
+   "subcategory": "utility",
+   "instrument": "both",
+   "tags": [
+    "switcher"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-tone-job": {
+   "subcategory": "boost",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "earthquaker-westwood": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "transparent"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-b9": {
+   "subcategory": "synth",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-bass-big-muff-pi": {
+   "subcategory": "fuzz",
+   "instrument": "bass",
+   "tags": [
+    "muff"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-big-muff-box": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "muff"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-big-muff-pi-tone-wicker": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "muff"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-black-russian": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "muff"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-canyon": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-cathedral": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-deluxe-mistress": {
+   "subcategory": "flanger",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-og-memory-man": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-memory-man-550-tt": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-germanium-big-muff-pi": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "muff",
+    "germanium"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-green-russian": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "muff"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-holy-grail": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-holy-grail-nano": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-hot-tubes": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-rams-head-big-muff-pi-j-mascis": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "muff"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-little-big-muff-pi": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "muff"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-lpb1": {
+   "subcategory": "boost",
+   "instrument": "guitar",
+   "tags": [
+    "clean"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-memory-boy": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-micro-pog": {
+   "subcategory": "octave",
+   "instrument": "both",
+   "tags": [
+    "polyphonic"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-micro-q-tron": {
+   "subcategory": "envelope",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-micro-synth": {
+   "subcategory": "synth",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-nano-big-muff-pi": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "muff"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-nano-pog": {
+   "subcategory": "octave",
+   "instrument": "both",
+   "tags": [
+    "polyphonic"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-nano-small-stone": {
+   "subcategory": "phaser",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-op-amp": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "muff"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-pitchfork": {
+   "subcategory": "pitch",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-pog2": {
+   "subcategory": "octave",
+   "instrument": "both",
+   "tags": [
+    "polyphonic"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-q-tron-plus": {
+   "subcategory": "envelope",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-small-clone": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-small-stone": {
+   "subcategory": "phaser",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-soul-food": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "klon"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ehx-superego": {
+   "subcategory": "synth",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "eventide-blackhole": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "ambient"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "eventide-h9-dark": {
+   "subcategory": "multi",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "eventide-h90": {
+   "subcategory": "multi",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "eventide-knife-drop": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [
+    "high-gain"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "eventide-modfactor": {
+   "subcategory": "multi",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "eventide-pitchfactor": {
+   "subcategory": "pitch",
+   "instrument": "guitar",
+   "tags": [
+    "harmonizer"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "eventide-riptide": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "eventide-rose": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "eventide-space": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "eventide-timefactor": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "eventide-ultratap": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "fender-engager": {
+   "subcategory": "boost",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "fender-ht-chorus": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "fender-ht-delay": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "fender-ht-distortion": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "fender-ht-fuzz": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "fender-ht-overdrive": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "fender-ht-reverb": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "fender-marine-layer": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "fender-mirror-image": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "fender-mtgla-tube": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [
+    "high-gain"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "fender-pugilist": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "fender-santa-ana": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "fender-bends": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "fulltone-69": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "fuzz-face"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "fulltone-clyde": {
+   "subcategory": "wah",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "fulltone-full-drive-v2": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "fulltone-full-drive-fd-3": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "fulltone-mdv": {
+   "subcategory": "vibe",
+   "instrument": "guitar",
+   "tags": [
+    "uni-vibe"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "fulltone-ocd": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "amp-like"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "fulltone-ocd-v2": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "amp-like"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "fulltone-octafuzz": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "octave-fuzz"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "fulltone-plimsoul": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "fulltone-supa-trem": {
+   "subcategory": "tremolo",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "ibanez-ad9": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ibanez-analog-delay-mini": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ibanez-cs9": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ibanez-fl9": {
+   "subcategory": "flanger",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ibanez-ph7": {
+   "subcategory": "phaser",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "ibanez-ts10": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ibanez-ts808": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ibanez-ts808hw": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ibanez-ts9": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ibanez-ts9dx": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ibanez-tube-screamer-mini": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-3-series-comp": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-3-series-delay": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-3-series-dist": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-3-series-fuzz": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-3-series-overdrive": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-3-series-reverb": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-3-series-screamer": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-angry-charlie-v3": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [
+    "amp-like"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-at": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [
+    "amp-like"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-bender": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "tone-bender"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-bonsai": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-charlie-brown-v4": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "amp-like"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-clover": {
+   "subcategory": "preamp",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-colour-box": {
+   "subcategory": "preamp",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-double-barrel-v4": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-hard-drive": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-kilt-v1": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-kilt2": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-lucky-cat-pink": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "tape"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-morning-glory-v4": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "bluesbreaker"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-muffaletta": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "muff"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-notaklon": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "klon"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-packrat": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [
+    "rat"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-panther-cub": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-panther-cup-2": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-pg14": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-pulp-n-peel-v4": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-smiley": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "fuzz-face"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-spring-tank": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "spring"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "jhs-superbolt-v2": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-1962x": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "bluesbreaker"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-aria": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [
+    "optical"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-blues-disorder": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-caverns": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-compressor-4-knob": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [
+    "ota"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-compressor-mini": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [
+    "ota"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-compressor-plus": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [
+    "ota"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-dm-drive": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-dark-side": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-eccos": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "tape"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-gc2": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [
+    "vca"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-halo": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-katana": {
+   "subcategory": "boost",
+   "instrument": "guitar",
+   "tags": [
+    "clean"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-mini-katana": {
+   "subcategory": "boost",
+   "instrument": "guitar",
+   "tags": [
+    "clean"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-monterey": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "fuzz-face"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-neutrino": {
+   "subcategory": "envelope",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-noble-screamer": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-oxblood": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-red-dirt": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-seafoam": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-super-mod-workstation": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "medium"
+  },
+  "keeley-super-phat-mod": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "keeley-tone-workstation": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "klon-centaur": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "klon"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "klon-ktr": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "klon"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "line6-dl4": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "line6-dl4-mk2": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "line6-dm4": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "line6-echo-park": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "line6-fm4": {
+   "subcategory": "filter",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "line6-helix": {
+   "subcategory": "multi",
+   "instrument": "guitar",
+   "tags": [
+    "amp-modeler"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "line6-helix-lt": {
+   "subcategory": "multi",
+   "instrument": "guitar",
+   "tags": [
+    "amp-modeler"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "line6-hx-one": {
+   "subcategory": "multi",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "line6-hx-stomp": {
+   "subcategory": "multi",
+   "instrument": "guitar",
+   "tags": [
+    "amp-modeler"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "line6-hx-stomp-xl": {
+   "subcategory": "multi",
+   "instrument": "guitar",
+   "tags": [
+    "amp-modeler"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "line6-mm4": {
+   "subcategory": "multi",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "line6-verbzilla": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "maxon-ad999": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "maxon-od808x": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "maxon-od9": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "maxon-od808": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mooer-baby-tuner": {
+   "subcategory": "tuner",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "mooer-black-secret": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [
+    "rat"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mooer-blues-crab": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "bluesbreaker"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mooer-ensemble-king": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [
+    "analog",
+    "dimension"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mooer-green-mile": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mooer-hustle-drive": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "mooer-micro-looper": {
+   "subcategory": "looper",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "mooer-ninety-orange": {
+   "subcategory": "phaser",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "mooer-ocean-machine": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mooer-pure-octave": {
+   "subcategory": "octave",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "mooer-radar": {
+   "subcategory": "ir-cab",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "mooer-reecho": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "medium"
+  },
+  "mooer-shimverb": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "shimmer"
+   ],
+   "subcategoryConfidence": "medium"
+  },
+  "mooer-yellow-comp": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [
+    "optical"
+   ],
+   "subcategoryConfidence": "medium"
+  },
+  "mxr-m234": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m87": {
+   "subcategory": "compressor",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m80": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [
+    "di"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m82": {
+   "subcategory": "envelope",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m84": {
+   "subcategory": "fuzz",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m288": {
+   "subcategory": "octave",
+   "instrument": "bass",
+   "tags": [
+    "down"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m103": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "octave-fuzz"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m169": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m292": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m299": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m173": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "fuzz-face"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m78": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m77": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m104": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m102": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [
+    "ota"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m291": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [
+    "ota"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m117r": {
+   "subcategory": "flanger",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m116": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [
+    "high-gain"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m193": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-joshua": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m133": {
+   "subcategory": "boost",
+   "instrument": "guitar",
+   "tags": [
+    "clean"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m148": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m195": {
+   "subcategory": "gate",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m267": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "octave-fuzz"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m107": {
+   "subcategory": "phaser",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m101": {
+   "subcategory": "phaser",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m290": {
+   "subcategory": "phaser",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m300": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m109-black": {
+   "subcategory": "eq",
+   "instrument": "guitar",
+   "tags": [
+    "graphic"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m135": {
+   "subcategory": "gate",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m134": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m75": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m132": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [
+    "ota"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m108-black": {
+   "subcategory": "eq",
+   "instrument": "guitar",
+   "tags": [
+    "graphic"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m281": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m305": {
+   "subcategory": "tremolo",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-m68": {
+   "subcategory": "vibe",
+   "instrument": "guitar",
+   "tags": [
+    "uni-vibe"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "mxr-csp027": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "transparent"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "origin-bassrig-64": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "origin-bassrig": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "origin-cali76-bass": {
+   "subcategory": "compressor",
+   "instrument": "bass",
+   "tags": [
+    "fet"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "origin-cali76-compact-deluxe": {
+   "subcategory": "compressor",
+   "instrument": "both",
+   "tags": [
+    "fet"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "origin-cali76-fet-comp": {
+   "subcategory": "compressor",
+   "instrument": "both",
+   "tags": [
+    "fet"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "origin-cali76-stacked": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [
+    "fet"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "origin-dcx-bass": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "origin-halcyon-gold": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "klon"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "origin-revivaldrive": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "amp-like"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "origin-revivaldrivecompact": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "amp-like"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "origin-sliderig-compact-deluxe-mk2": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "proco-lil-rat": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [
+    "rat"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "proco-rat-2": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [
+    "rat"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "pro-co-big-box-rat": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [
+    "rat"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "proco-turbo-rat": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [
+    "rat"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "source-audio-atlas": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "source-audio-c4": {
+   "subcategory": "synth",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "source-audio-collider": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "source-audio-eq2": {
+   "subcategory": "eq",
+   "instrument": "both",
+   "tags": [
+    "graphic"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "source-audio-kingmaker": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "source-audio-mercury": {
+   "subcategory": "flanger",
+   "instrument": "guitar",
+   "tags": [
+    "through-zero"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "source-audio-nemesis": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "source-audio-spectrum": {
+   "subcategory": "filter",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "source-audio-true-spring": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "spring"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "source-audio-ventris": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-bigsky": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-bigsky-mx": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-bluesky": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-bluesky-v2": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-brigadier": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-cloudburst": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "ambient"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-compadre": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [
+    "vca"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-deco": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "tape"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-deco-v2": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "tape"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-dig": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-dig-v2": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "digital"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-elcap": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "tape"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-elcap-v2": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "tape"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-flint": {
+   "subcategory": "tremolo",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-flint-v2": {
+   "subcategory": "tremolo",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-iridium": {
+   "subcategory": "amp-sim",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-lex": {
+   "subcategory": "rotary",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-mobius": {
+   "subcategory": "multi",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-nightsky": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "ambient"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-ola": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-orbit": {
+   "subcategory": "flanger",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-riverside": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-sunset": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-timeline": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "strymon-volante": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "tape"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "tc-afterglow": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "tc-corona": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "tc-dark-matter": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "tc-ditto-2": {
+   "subcategory": "looper",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "tc-ditto": {
+   "subcategory": "looper",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "tc-ditto2": {
+   "subcategory": "looper",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "tc-flashback2": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "tc-flashback2mini": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "tc-hof2-mini": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "tc-halloffame2": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "tcelectronic-helix": {
+   "subcategory": "phaser",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "tc-hypergravity": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "tc-iron-curtain": {
+   "subcategory": "gate",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "tc-mojomojo": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "tc-plethora": {
+   "subcategory": "multi",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "tc-polytune-3": {
+   "subcategory": "tuner",
+   "instrument": "both",
+   "tags": [
+    "polyphonic"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "tc-poly3mini": {
+   "subcategory": "tuner",
+   "instrument": "both",
+   "tags": [
+    "polyphonic"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "tc-poly3noir": {
+   "subcategory": "tuner",
+   "instrument": "both",
+   "tags": [
+    "polyphonic"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "tc-sentry": {
+   "subcategory": "gate",
+   "instrument": "both",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "tcelectronic-shaker": {
+   "subcategory": "vibe",
+   "instrument": "guitar",
+   "tags": [
+    "vibrato"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "tc-skysurfer": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "tc-spark-booster": {
+   "subcategory": "boost",
+   "instrument": "guitar",
+   "tags": [
+    "clean"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "tc-spark": {
+   "subcategory": "boost",
+   "instrument": "guitar",
+   "tags": [
+    "clean"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "tc-spectra-comp": {
+   "subcategory": "compressor",
+   "instrument": "bass",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "tcelectronic-subnup": {
+   "subcategory": "octave",
+   "instrument": "both",
+   "tags": [
+    "up",
+    "down",
+    "polyphonic"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "tc-vortex": {
+   "subcategory": "flanger",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "tech21-bass-driver-di": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [
+    "di"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "tech21-flyrig-5": {
+   "subcategory": "multi",
+   "instrument": "guitar",
+   "tags": [
+    "amp-modeler"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "tech21-sansamp-bass-driver": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [
+    "di"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "tech21-sansamp-classic": {
+   "subcategory": "amp-sim",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "tech21-sansamp-gt2": {
+   "subcategory": "amp-sim",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "tech21-vtbassdi": {
+   "subcategory": "preamp",
+   "instrument": "bass",
+   "tags": [
+    "di"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ua-1176": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [
+    "fet"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ua-astra": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "ua-del-verb": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ua-dream": {
+   "subcategory": "amp-sim",
+   "instrument": "guitar",
+   "tags": [
+    "american"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ua-galaxy": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "tape"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ua-golden": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ua-lion": {
+   "subcategory": "amp-sim",
+   "instrument": "guitar",
+   "tags": [
+    "british"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ua-max": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "ua-orion": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "tape"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ua-ruby": {
+   "subcategory": "amp-sim",
+   "instrument": "guitar",
+   "tags": [
+    "british"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ua-starlight": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ua-teletronix": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [
+    "optical"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "ua-woodrow": {
+   "subcategory": "amp-sim",
+   "instrument": "guitar",
+   "tags": [
+    "american"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "vox-bigbadwah": {
+   "subcategory": "wah",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "vox-ice9": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "vox-satchurator": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "vox-wah": {
+   "subcategory": "wah",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "vox-valvenergy-silk-drive": {
+   "subcategory": "amp-sim",
+   "instrument": "guitar",
+   "tags": [
+    "american"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "walrus-ages": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "walrus-arp87": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "walrus-deepsix": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [
+    "ota"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "walrus-descent": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "walrus-emissary": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "walrus-eras": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "walrus-fathom": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "multi"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "walrus-ironhorse": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [
+    "rat"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "walrus-julia": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "walrus-julianna": {
+   "subcategory": "chorus",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "walrus-kangra": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "walrus-lillian": {
+   "subcategory": "phaser",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "walrus-mayflower": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "walrus-monument": {
+   "subcategory": "tremolo",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "walrus-polychrome": {
+   "subcategory": "flanger",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "walrus-slo": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "ambient"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "walrus-voyager": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "wampler-belle": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "transparent"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "wampler-dualfusion": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "wampler-ego": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "wampler-ego-76": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [
+    "fet"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "wampler-euphoria": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "transparent"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "wampler-miniego": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "wampler-minifaux": {
+   "subcategory": "reverb",
+   "instrument": "guitar",
+   "tags": [
+    "spring"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "wampler-paisley": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "wampler-pantheon": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "bluesbreaker"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "wampler-plexidrive": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "amp-like"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "wampler-plexideluxe": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "amp-like"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "wampler-ratsbane": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [
+    "rat"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "wampler-sovereign": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "wampler-tapeecho": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "tape"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "wampler-terraform": {
+   "subcategory": "multi",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "wampler-triplewreck": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [
+    "high-gain"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "wampler-tumnus": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "klon"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "wampler-tumnus-deluxe": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "klon"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "wampler-tweed57": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "amp-like"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "wayhuge-wm71": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "wayhuge-conquistador": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "wayhuge-echopuss": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "wayhuge-fat-sandwich": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "wayhuge-wm32": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "wayhuge-wm22": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "ts"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "wayhuge-porkloin": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "wayhuge-redllama": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "wayhuge-wm23": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "wayhuge-saucybox": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "wayhuge-whe707": {
+   "subcategory": "delay",
+   "instrument": "guitar",
+   "tags": [
+    "analog"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "wayhuge-swollenpickle": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "muff"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "wayhuge-wm41": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "muff"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "xotic-acbooster": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "xotic-acplus": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "xotic-bbplus": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "xotic-bb": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "xotic-ep": {
+   "subcategory": "boost",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "xotic-rcbooster": {
+   "subcategory": "boost",
+   "instrument": "guitar",
+   "tags": [
+    "clean"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "xotic-rcboosterv2": {
+   "subcategory": "boost",
+   "instrument": "guitar",
+   "tags": [
+    "clean"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "xotic-sl": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [
+    "amp-like"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "xotic-soul-driven": {
+   "subcategory": "overdrive",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "xotic-sp": {
+   "subcategory": "compressor",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "zvex-boxofrock": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [
+    "amp-like"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "zvex-boxofrock-vexter": {
+   "subcategory": "distortion",
+   "instrument": "guitar",
+   "tags": [
+    "amp-like"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "zvex-fuzzfactory": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "germanium"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "zvex-fuzzfactory-vexter": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [
+    "germanium"
+   ],
+   "subcategoryConfidence": "high"
+  },
+  "zvex-mastotron": {
+   "subcategory": "fuzz",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "zvex-superduper2in1": {
+   "subcategory": "boost",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  },
+  "zvex-superhardon": {
+   "subcategory": "boost",
+   "instrument": "guitar",
+   "tags": [],
+   "subcategoryConfidence": "high"
+  }
+ },
+ "sounds": {}
+}
