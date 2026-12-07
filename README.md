@@ -2,10 +2,13 @@
 
 Content library for [RIG](https://rig.3xhaust.dev), a web guitar/bass multi-effects app:
 
-- **526 real pedal photos**: top-down, transparent background, cropped, PNG at most 400 px wide, with real-world sizes in inches.
-- **Control layouts for all 526 pedals**: where each knob, switch, footswitch and LED sits on the photo, and what is printed next to it, so the app can put working controls exactly on the picture.
+- **About 8,950 real pedal photos**: top-down, transparent background, cropped, PNG at most 400 px wide, with real-world sizes in inches. Every pedal has a subcategory (32, in 9 groups), an instrument (guitar, bass or both) and tags such as delay or reverb type, with Korean labels.
+- **Control layouts**: where each knob, switch, footswitch and LED sits on the photo, and what is printed next to it, so the app can put working controls exactly on the picture. All 526 original pedals have them; the newer pedals do not yet (`controls: null`).
+- **Amps and cabinets**: front-view photos of guitar and bass amps (heads and combos) and speaker cabinets, with real sizes, voicing families and, for the most common amps, control layouts in the same format as the pedals.
 - **DSP fallback hints for every pedal**: a circuit family plus a few voicing numbers, used when there is no capture file.
-- **Free sound files**: NAM (`.nam`), AIDA-X (`.json`), GuitarML/Proteus (`.json`) and impulse responses (`.wav`). A file is copied here only if its licence allows redistribution. Otherwise the catalog points at the original URL, or links to the page only.
+- **Free sound files**: NAM (`.nam`), AIDA-X (`.json`), GuitarML/Proteus (`.json`) and impulse responses (`.wav`), linked to the pedal, amp or cabinet they capture. A file is copied here only if its licence allows redistribution. Otherwise the catalog points at the original URL, or links to the page only.
+
+The new pedals, the amps, cabinets and sounds, and the taxonomy are in [`incoming/`](incoming/) until they are merged into `catalog.json` (see [Incoming gear](#incoming-gear-not-merged-yet)).
 
 Everything is described in one file, [`catalog.json`](catalog.json). Credits are in [`CREDITS.md`](CREDITS.md) and licence texts in [`LICENSES/`](LICENSES/).
 
@@ -13,25 +16,21 @@ Everything is described in one file, [`catalog.json`](catalog.json). Credits are
 
 Every path in the catalog is relative to the repository root. Fetch files through jsDelivr, with raw GitHub as the fallback.
 
-jsDelivr refuses a GitHub repository bigger than 50 MB ("Package size exceeded"), and this one is bigger. So `@main` does **not** work on jsDelivr. Each top folder is mirrored into a smaller branch, and you pick the branch by path prefix (`catalog.cdn.shards`):
-
-| path prefix | jsDelivr ref |
-| --- | --- |
-| `catalog.json`, `pedals/` | `cdn-pedals` |
-| `sounds/nam/`, `sounds/aidax/`, `sounds/proteus/` | `cdn-models` |
-| `sounds/ir/` | `cdn-ir` |
+jsDelivr refuses a GitHub repository bigger than 50 MB ("Package size exceeded"), and this one is far bigger. So `@main` does **not** work on jsDelivr. The files are mirrored into smaller branches (`cdn-*`), and `catalog.cdn.shards` says which branch serves which path prefix; the longest matching prefix wins. Read the table from the catalog instead of hard-coding it, because branches are added as the library grows:
 
 ```js
-const SHARDS = { 'catalog.json': 'cdn-pedals', 'pedals/': 'cdn-pedals', 'sounds/nam/': 'cdn-models',
-  'sounds/aidax/': 'cdn-models', 'sounds/proteus/': 'cdn-models', 'sounds/ir/': 'cdn-ir' };
-const ref = (path) => SHARDS[Object.keys(SHARDS).filter((p) => path.startsWith(p)).sort((a, b) => b.length - a.length)[0]];
+const catalog = await (await fetch('https://cdn.jsdelivr.net/gh/3x-haust/rig-library@cdn-pedals/catalog.json')).json();
+const { shards } = catalog.cdn;
+const ref = (path) => shards[Object.keys(shards).filter((p) => path.startsWith(p)).sort((a, b) => b.length - a.length)[0]];
 const urls = (path) => [
   `https://cdn.jsdelivr.net/gh/3x-haust/rig-library@${ref(path)}/${path}`,
   `https://raw.githubusercontent.com/3x-haust/rig-library/main/${path}`,
 ];
 ```
 
-Each shard branch stays well under 50 MB, and no file is larger than 20 MB (jsDelivr's per-file limit). After changing `main`, run `sh scripts/publish-cdn.sh` and push the three `cdn-*` branches. To pin a version, use a shard commit hash as the ref.
+Before the merge the table is `catalog.json` and `pedals/` → `cdn-pedals`, `sounds/nam/`, `sounds/aidax/`, `sounds/proteus/` → `cdn-models`, `sounds/ir/` → `cdn-ir`. `catalog.json` stays on `cdn-pedals`, so the URL above keeps working. `catalog.cdn.pinned` lists files a branch keeps serving for older app builds (the original 526 pedal photos stay in `cdn-pedals`).
+
+Each shard branch stays under 48 MB, and no file is larger than 20 MB (jsDelivr's per-file limit). After changing `main`, run `node scripts/publish-cdn.mjs` and push every `cdn-*` branch it prints. To pin a version, use a shard commit hash as the ref.
 
 ## Layout
 
@@ -42,11 +41,17 @@ sounds/nam/<id>.nam     Neural Amp Modeler models
 sounds/aidax/<id>.json  AIDA-X (RTNeural Keras-style) models
 sounds/proteus/<id>.json GuitarML / Proteus / NeuralPi models
 sounds/ir/<id>.wav      impulse responses (cabinet and reverb)
+sounds/<kind>/<pack>/   newer sound files, one folder per source (own CDN branches)
 LICENSES/               third-party licence texts
 CREDITS.md              sources, authors and licences
 scripts/validate.mjs    checks the catalog against the files
 scripts/merge-controls.mjs  copies annotations/controls-*.json (+ selector-angles.json) into catalog.json
-scripts/publish-cdn.sh  refreshes the cdn-* branches that jsDelivr serves
+scripts/publish-cdn.mjs refreshes the cdn-* branches that jsDelivr serves (publish-cdn.sh calls it)
+scripts/merge-incoming.mjs folds incoming/ into catalog.json
+incoming/               new gear waiting to be merged (see "Incoming gear")
+amps/<id>.png           amp photos (front view)
+cabs/<id>.png           cabinet photos (front view)
+scripts/build/          how incoming/ was built (more_gear.py, more_amps.py, more_sounds.py, more_credits.py)
 ```
 
 ## catalog.json schema
@@ -156,13 +161,137 @@ type Sound = {
 - **Voxengo IRs** may be shared only free of charge, unaltered, with the notice in `LICENSES/Voxengo-IMreverbs.txt`, and nobody may profit from distributing them. Show the attribution.
 - **CC BY-SA / GPL files.** Show `attribution` somewhere in the app (an about or credits screen listing the files in use is enough).
 
+## Incoming gear (not merged yet)
+
+The `incoming/` folder holds a large addition that is kept apart from `catalog.json` so it can be merged in one step.
+`scripts/validate.mjs` already checks `catalog.json` **plus** `incoming/` (merged in memory); `--catalog-only` checks the catalog alone.
+
+| file | what | merged into |
+| --- | --- | --- |
+| `incoming/pedals.json` | `Pedal[]`: new pedals (photos in `pedals/`) | appended to `pedals` |
+| `incoming/amps.json` | `Amp[]`: amp heads and combos (photos in `amps/`) | new `amps` |
+| `incoming/cabs.json` | `Cab[]`: speaker cabinets (photos in `cabs/`) | new `cabs` |
+| `incoming/sounds.json` | `Sound[]`: new captures and IRs (files in `sounds/`) | appended to `sounds` |
+| `incoming/retag.json` | `{ pedals: {id: fields}, sounds: {id: fields} }`: fields to set on existing entries (`null` deletes a field) | applied per id |
+| `incoming/taxonomy.json` | categories, tags and Korean labels | new `taxonomy` |
+| `incoming/cdn.json` | `{ shards, pinned, note }`: new jsDelivr branches | merged into `cdn` |
+
+### How incoming/ was built
+
+The scripts in `scripts/build/` record how the files were made; they read a scratch folder of downloads and agent
+notes that is not part of the repository, so they are documentation rather than something to rerun as is.
+
+- `more_gear.py`: every pedal Pedal Playground lists (branch `beta`) plus pedals that only exist in its forks, minus the
+  526 already here, deduplicated by name and image hash. Photos trimmed, made transparent, 100 px per inch, at most 400 px.
+  Subcategory, instrument and tags were assigned from name, brand and photo, then low-confidence ones re-checked against
+  the photos; `subcategoryConfidence: "low"` marks the rest.
+- `more_amps.py`: amp and cabinet photos (maker or Wikimedia Commons, straight front view) and control layouts.
+- `more_sounds.py`: sound files from openly licensed sources, the gear links, and the sound CDN branches.
+- `more_credits.py`: the generated parts of `CREDITS.md`.
+
+### How to merge
+
+```sh
+git merge feat/more-gear                 # after the control annotations on main are in
+node scripts/merge-incoming.mjs          # writes catalog.json; rebuilds every captures[] from pedalId / ampId / cabId
+node scripts/validate.mjs --catalog-only
+git rm -r incoming && git commit         # the catalog now holds everything
+node scripts/publish-cdn.mjs main        # builds every cdn-* branch listed in catalog.cdn.shards
+git push origin main $(git branch --list 'cdn-*' --format='%(refname:short)')
+```
+
+`merge-incoming.mjs` fails on an id that already exists, so it is safe to run once; to redo it, check out `catalog.json` again first.
+The app has to learn the new shard branches: read `catalog.cdn.shards` instead of a hard-coded table (the README snippet above
+was written for three branches). Older builds keep working because `cdn.pinned` keeps the original 526 pedal photos
+(and `catalog.json`) in `cdn-pedals`.
+
+### CDN shards
+
+jsDelivr serves a branch only if it is under 50 MB. `pedals/` is now about 360 MB, so it is split by the first character of
+the file name (`pedals/a` → `cdn-pedals-af`, …; longest prefix wins, every branch at most 40 MB). `amps/` and `cabs/` go to
+`cdn-amps`; new sound files that would not fit `cdn-models` / `cdn-ir` get their own prefix and branch (see `incoming/cdn.json`).
+When a branch grows past 40 MB, add a longer prefix (e.g. `pedals/bo` → `cdn-pedals-bo`) instead of repacking, so published
+URLs stay stable. `publish-cdn.mjs` refuses to build a branch over 48 MB, and `validate.mjs` reports every branch size.
+
+### New fields
+
+```ts
+type Pedal = {
+  // ...all fields above, plus:
+  subcategory: string;                 // taxonomy.pedalSubcategories[].id: boost | overdrive | distortion | fuzz | compressor | gate
+                                       // | wah | envelope | filter | octave | pitch | synth | chorus | flanger | phaser | tremolo
+                                       // | vibe | rotary | ring-mod | lofi | glitch | delay | reverb | looper | eq | preamp
+                                       // | amp-sim | ir-cab | multi | volume | tuner | utility
+  instrument: 'guitar' | 'bass' | 'both';
+  tags: string[];                      // ids from that subcategory's tag list, e.g. delay: analog | tape | digital | multi | reverse
+  subcategoryConfidence: 'high' | 'medium' | 'low';   // low = guessed from the name and photo; worth a human look
+  sizeSource?: string;                 // where widthIn/heightIn come from
+  sizeMismatch?: number;               // photo proportions differ from widthIn/heightIn by this fraction (> 0.15)
+};
+// `category` stays (legacy, coarser); new pedals fill it from taxonomy legacyCategory.
+
+type Amp = {
+  id: string; brand: string; name: string;             // real product name
+  instrument: 'guitar' | 'bass';
+  format: 'head' | 'combo' | 'rack' | 'lunchbox';
+  voicing: string;                                     // taxonomy.ampVoicings[].id
+  watts?: number; channels?: number;
+  speakers?: string; speakerModel?: string; back?: 'open' | 'closed' | 'ported';   // combos
+  panelOn: 'front' | 'top' | 'rear';                   // where the control panel faces
+  image: string;                                       // "amps/<id>.png": straight front view, transparent, <= 800 px wide
+  imageWidthPx: number; imageHeightPx: number;
+  imageSource: { source: string; url: string; fileUrl?: string; credit: string; license: string };
+  panel?: { image: string; imageWidthPx: number; imageHeightPx: number; imageSource: {...} };   // top-panel amps
+  widthIn: number; heightIn: number; depthIn?: number; // front face, inches
+  sizeSource: string;                                  // URL of the spec, or "estimated"
+  sizeEstimated?: true;
+  controls: Control[] | null;                          // same schema as pedals (x/y/d of `image`, or of `panel.image`)
+  controlsOn?: 'image' | 'panel';
+  captures: string[];                                  // sounds with ampId = this id
+  note?: string;
+};
+
+type Cab = {
+  id: string; brand: string; name: string; instrument: 'guitar' | 'bass';
+  speakers: string;                                    // "4x12", "8x10", "1x15"
+  speakerModel?: string; back?: 'open' | 'closed' | 'ported';
+  image: string;                                       // "cabs/<id>.png"
+  imageWidthPx: number; imageHeightPx: number; imageSource: {...};
+  widthIn: number; heightIn: number; depthIn?: number; sizeSource: string; sizeEstimated?: true;
+  captures: string[];                                  // IRs with cabId = this id
+  note?: string;
+};
+
+type Sound = {
+  // ...all fields above, plus:
+  ampId?: string;                      // capture of an amp in catalog.amps (an amp+cab capture may also have cabId)
+  cabId?: string;                      // IR of a cab in catalog.cabs
+  note?: string;                       // e.g. format caveats; see below
+  speakers?: string; mic?: string;     // cabinet IRs, when the source says
+};
+```
+
+Sound caveats:
+
+- `architecture: "SlimmableContainer"` is the NAM A2 format (VoLum captures). It needs NAM core 0.7 or newer; older NAM
+  players, and the WaveNet/LSTM loaders most web ports have, cannot read it. The other new NAM files are standard WaveNet or LSTM.
+- `format: "smartamp-wavenet-json"` (GuitarML SmartGuitarAmp / SmartGuitarPedal) is not the Proteus `model_data` format;
+  these are linked only.
+- Hopkins reverb IRs were converted to 16-bit PCM; Adventure Kid IRs are 32-bit float WAVs (`sampleFormat: "float"`).
+- `manual: true` with a zip URL (Adventure Kid, Hopkins originals) means: download the archive and pick the file named in `settings`.
+
+`taxonomy` holds the display data: `instruments`, `pedalGroups` (드라이브, 다이내믹, 필터, 피치, 모듈레이션, 공간계, 톤·앰프, 멀티,
+유틸리티) with their `subcategories`, `pedalSubcategories` (`id`, `ko`, `en`, `group`, `legacyCategory`, default dsp `family`,
+`tags` with `ko` labels), `familyByTag` (dsp family a tag implies), `ampVoicings`, `ampFormats`, `cabTags` and `soundGear`.
+Show `ko` in the Korean UI.
+
 ## Validate
 
 ```
 node scripts/validate.mjs
 ```
 
-This checks that every catalog path exists and that every image is a transparent PNG at most 400 px wide. It parses every sound file: NAM, AIDA-X and Proteus JSON with a shape check, and the header of each WAV. It also checks that no file is over 20 MB, that every sound has a licence, and that every id and reference resolves. It has no dependencies (Node 18+).
+This checks that every catalog path exists and that every image is a transparent PNG at most 400 px wide (800 px for amps and cabs). It parses every sound file: NAM, AIDA-X and Proteus JSON with a shape check, and the header of each WAV. It also checks that no file is over 20 MB, that every sound has a licence, that every id and reference resolves (pedalId, ampId, cabId, captures), that subcategories, tags, voicings and formats exist in the taxonomy, and that every jsDelivr branch stays under 48 MB. It has no dependencies (Node 18+).
 
 ## Licence
 
